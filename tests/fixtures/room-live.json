@@ -1,0 +1,250 @@
+{
+ "status": 200,
+ "message": "",
+ "data": {
+  "stream": {
+   "baseSteamInfoList": [
+    {
+     "sCdnType": "AL",
+     "iIsMaster": 0,
+     "lChannelId": 1866617456,
+     "lSubChannelId": 1866617456,
+     "lPresenterUid": 1866617456,
+     "sStreamName": "1866617456-1866617456-8017060927662718976-3733358368-10057-A-0-1",
+     "sFlvUrl": "http://al.flv.huya.com/src",
+     "sFlvUrlSuffix": "flv",
+     "sFlvAntiCode": "wsSecret=93f34913c00044b3f0ea7624b57d7a94&wsTime=6b2387b6&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D&ctype=tars_mp&fs=bgct&t=102",
+     "sHlsUrl": "http://al.hls.huya.com/src",
+     "sHlsUrlSuffix": "m3u8",
+     "sHlsAntiCode": "wsSecret=93f34913c00044b3f0ea7624b57d7a94&wsTime=6b2387b6&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D&ctype=tars_mp&fs=bgct&t=102",
+     "iLineIndex": 3,
+     "iIsMultiStream": 1,
+     "iPCPriorityRate": -1,
+     "iWebPriorityRate": -1,
+     "iMobilePriorityRate": -1,
+     "vFlvIPList": [],
+     "iIsP2PSupport": 0,
+     "sP2pUrl": "http://al.p2p.huya.com/huyalive",
+     "sP2pUrlSuffix": "slice",
+     "sP2pAntiCode": "",
+     "lFreeFlag": 2,
+     "iIsHEVCSupport": 0,
+     "vP2pIPList": [],
+     "mpExtArgs": [],
+     "lTimespan": 16135995307,
+     "newCFlvAntiCode": "wsSecret=93f34913c00044b3f0ea7624b57d7a94&wsTime=6b2387b6&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D&ctype=tars_mp&fs=bgct&t=102"
+    },
+    {
+     "sCdnType": "TX",
+     "iIsMaster": 0,
+     "lChannelId": 1866617456,
+     "lSubChannelId": 1866617456,
+     "lPresenterUid": 1866617456,
+     "sStreamName": "1866617456-1866617456-8017060927662718976-3733358368-10057-A-0-1",
+     "sFlvUrl": "http://tx.flv.huya.com/src",
+     "sFlvUrlSuffix": "flv",
+     "sFlvAntiCode": "wsSecret=93f34913c00044b3f0ea7624b57d7a94&wsTime=6b2387b6&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D&ctype=tars_mp&fs=bgct&t=102",
+     "sHlsUrl": "http://tx.hls.huya.com/src",
+     "sHlsUrlSuffix": "m3u8",
+     "sHlsAntiCode": "wsSecret=93f34913c00044b3f0ea7624b57d7a94&wsTime=6b2387b6&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D&ctype=tars_mp&fs=bgct&t=102",
+     "iLineIndex": 5,
+     "iIsMultiStream": 1,
+     "iPCPriorityRate": 0,
+     "iWebPriorityRate": 0,
+     "iMobilePriorityRate": 0,
+     "vFlvIPList": [],
+     "iIsP2PSupport": 0,
+     "sP2pUrl": "http://tx.p2p.huya.com/huyalive",
+     "sP2pUrlSuffix": "slice",
+     "sP2pAntiCode": "",
+     "lFreeFlag": 1,
+     "iIsHEVCSupport": 0,
+     "vP2pIPList": [],
+     "mpExtArgs": [],
+     "lTimespan": 16135995307,
+     "newCFlvAntiCode": "wsSecret=93f34913c00044b3f0ea7624b57d7a94&wsTime=6b2387b6&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D&ctype=tars_mp&fs=bgct&t=102"
+    },
+    {
+     "sCdnType": "HS",
+     "iIsMaster": 0,
+     "lChannelId": 1866617456,
+     "lSubChannelId": 1866617456,
+     "lPresenterUid": 1866617456,
+     "sStreamName": "1866617456-1866617456-8017060927662718976-3733358368-10057-A-0-1",
+     "sFlvUrl": "http://hs.flv.huya.com/huyalive",
+     "sFlvUrlSuffix": "flv",
+     "sFlvAntiCode": "wsSecret=93f34913c00044b3f0ea7624b57d7a94&wsTime=6b2387b6&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D&ctype=tars_mp&fs=bgct&t=102",
+     "sHlsUrl": "http://hs.hls.huya.com/huyalive",
+     "sHlsUrlSuffix": "m3u8",
+     "sHlsAntiCode": "wsSecret=93f34913c00044b3f0ea7624b57d7a94&wsTime=6b2387b6&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D&ctype=tars_mp&fs=bgct&t=102",
+     "iLineIndex": 14,
+     "iIsMultiStream": 1,
+     "iPCPriorityRate": 100,
+     "iWebPriorityRate": 100,
+     "iMobilePriorityRate": 100,
+     "vFlvIPList": [],
+     "iIsP2PSupport": 0,
+     "sP2pUrl": "http://hs.p2p.huya.com/huyalive",
+     "sP2pUrlSuffix": "slice",
+     "sP2pAntiCode": "",
+     "lFreeFlag": 0,
+     "iIsHEVCSupport": 0,
+     "vP2pIPList": [],
+     "mpExtArgs": [],
+     "lTimespan": 16135995307,
+     "newCFlvAntiCode": "wsSecret=93f34913c00044b3f0ea7624b57d7a94&wsTime=6b2387b6&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D&ctype=tars_mp&fs=bgct&t=102"
+    }
+   ],
+   "hls": {
+    "multiLine": [
+     {
+      "url": "http://tx.hls.huya.com/src/1866617456-1866617456-8017060927662718976-3733358368-10057-A-0-1.m3u8?ratio=2000&wsSecret=93f34913c00044b3f0ea7624b57d7a94&wsTime=6b2387b6&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D&ctype=tars_mp&fs=bgct&t=102",
+      "cdnType": "TX",
+      "webPriorityRate": 0,
+      "lineIndex": 5
+     },
+     {
+      "url": "http://hs.hls.huya.com/huyalive/1866617456-1866617456-8017060927662718976-3733358368-10057-A-0-1.m3u8?ratio=2000&wsSecret=93f34913c00044b3f0ea7624b57d7a94&wsTime=6b2387b6&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D&ctype=tars_mp&fs=bgct&t=102",
+      "cdnType": "HS",
+      "webPriorityRate": 100,
+      "lineIndex": 14
+     }
+    ],
+    "rateArray": [
+     {
+      "sDisplayName": "蓝光4M",
+      "iBitRate": 0,
+      "iCodecType": 0,
+      "iCompatibleFlag": 0,
+      "iHEVCBitRate": -1
+     },
+     {
+      "sDisplayName": "超清",
+      "iBitRate": 2000,
+      "iCodecType": 0,
+      "iCompatibleFlag": 0,
+      "iHEVCBitRate": 2000
+     },
+     {
+      "sDisplayName": "流畅",
+      "iBitRate": 500,
+      "iCodecType": 0,
+      "iCompatibleFlag": 0,
+      "iHEVCBitRate": 500
+     }
+    ]
+   },
+   "flv": {
+    "multiLine": [
+     {
+      "url": "http://tx.flv.huya.com/src/1866617456-1866617456-8017060927662718976-3733358368-10057-A-0-1.flv?wsSecret=93f34913c00044b3f0ea7624b57d7a94&wsTime=6b2387b6&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D&ctype=tars_mp&fs=bgct&t=102",
+      "cdnType": "TX",
+      "webPriorityRate": 0,
+      "lineIndex": 5
+     },
+     {
+      "url": "http://hs.flv.huya.com/huyalive/1866617456-1866617456-8017060927662718976-3733358368-10057-A-0-1.flv?wsSecret=93f34913c00044b3f0ea7624b57d7a94&wsTime=6b2387b6&fm=RFdxOEJjSjNoNkRKdDZUWV8kMF8kMV8kMl8kMw%3D%3D&ctype=tars_mp&fs=bgct&t=102",
+      "cdnType": "HS",
+      "webPriorityRate": 100,
+      "lineIndex": 14
+     }
+    ],
+    "rateArray": [
+     {
+      "sDisplayName": "蓝光4M",
+      "iBitRate": 0,
+      "iCodecType": 0,
+      "iCompatibleFlag": 0,
+      "iHEVCBitRate": -1
+     },
+     {
+      "sDisplayName": "超清",
+      "iBitRate": 2000,
+      "iCodecType": 0,
+      "iCompatibleFlag": 0,
+      "iHEVCBitRate": 2000
+     },
+     {
+      "sDisplayName": "流畅",
+      "iBitRate": 500,
+      "iCodecType": 0,
+      "iCompatibleFlag": 0,
+      "iHEVCBitRate": 500
+     }
+    ]
+   }
+  },
+  "liveStatus": "ON",
+  "profileInfo": {
+   "uid": 1866617456,
+   "yyid": 2119298580,
+   "nick": "李多多sweetie",
+   "avatar180": "https://huyaimg.msstatic.com/avatar/1071/97/1b70b2b18fa156936b69e336addd50_180_135.jpg?1687867987",
+   "activityId": 0,
+   "activityCount": 12055,
+   "privateHost": "2119298580",
+   "profileRoom": 125764
+  },
+  "liveData": {
+   "cameraOpen": 0,
+   "isPlatinum": 1,
+   "avatar180": "https://huyaimg.msstatic.com/avatar/1071/97/1b70b2b18fa156936b69e336addd50_180_135.jpg?1687867987",
+   "yyid": 2119298580,
+   "channel": 1866617456,
+   "profileHomeHost": "2119298580",
+   "codecType": 0,
+   "liveCompatibleFlag": 0,
+   "red": 0,
+   "activityId": 0,
+   "isBluRay": 1,
+   "level": 35,
+   "bluRayMBitRate": "4M",
+   "roomName": "",
+   "contentIntro": "魅力新星",
+   "profileRoom": 125764,
+   "shortChannel": 0,
+   "privateHost": "2119298580",
+   "userCount": 546341,
+   "gameHostName": "lol",
+   "liveChannel": 1866617456,
+   "recommendStatus": 496,
+   "recommendTagName": "魅力新星",
+   "gid": 1,
+   "isAutoBitrate": 0,
+   "streamsInfo": "[{\"sCdnType\":\"AL\",\"iIsMaster\":0,\"lChannelId\":1866617456,\"lSubChannelId\":1866617456,\"lPresenterUid\":1866617456,\"sStreamName\":\"1866617456-1866617456-8017060927662718976-3733358368-10057-A-0-1\",\"sFlvUrl\":\"http://al.flv.huya.com/src\",\"sFlvUrlSuffix\":\"flv\",\"sFlvAntiCode\":\"\",\"sHlsUrl\":\"http://al.hls.huya.com/src\",\"sHlsUrlSuffix\":\"m3u8\",\"sHlsAntiCode\":\"\",\"iLineIndex\":3,\"iIsMultiStream\":1,\"iPCPriorityRate\":-1,\"iWebPriorityRate\":-1,\"iMobilePriorityRate\":-1,\"vFlvIPList\":[],\"iIsP2PSupport\":0,\"sP2pUrl\":\"http://al.p2p.huya.com/huyalive\",\"sP2pUrlSuffix\":\"slice\",\"sP2pAntiCode\":\"\",\"lFreeFlag\":2,\"iIsHEVCSupport\":0,\"vP2pIPList\":[],\"mpExtArgs\":{},\"lTimespan\":16135995307},{\"sCdnType\":\"TX\",\"iIsMaster\":0,\"lChannelId\":1866617456,\"lSubChannelId\":1866617456,\"lPresenterUid\":1866617456,\"sStreamName\":\"1866617456-1866617456-8017060927662718976-3733358368-10057-A-0-1\",\"sFlvUrl\":\"http://tx.flv.huya.com/src\",\"sFlvUrlSuffix\":\"flv\",\"sFlvAntiCode\":\"\",\"sHlsUrl\":\"http://tx.hls.huya.com/src\",\"sHlsUrlSuffix\":\"m3u8\",\"sHlsAntiCode\":\"\",\"iLineIndex\":5,\"iIsMultiStream\":1,\"iPCPriorityRate\":0,\"iWebPriorityRate\":0,\"iMobilePriorityRate\":0,\"vFlvIPList\":[],\"iIsP2PSupport\":0,\"sP2pUrl\":\"http://tx.p2p.huya.com/huyalive\",\"sP2pUrlSuffix\":\"slice\",\"sP2pAntiCode\":\"\",\"lFreeFlag\":1,\"iIsHEVCSupport\":0,\"vP2pIPList\":[],\"mpExtArgs\":{},\"lTimespan\":16135995307},{\"sCdnType\":\"HS\",\"iIsMaster\":0,\"lChannelId\":1866617456,\"lSubChannelId\":1866617456,\"lPresenterUid\":1866617456,\"sStreamName\":\"1866617456-1866617456-8017060927662718976-3733358368-10057-A-0-1\",\"sFlvUrl\":\"http://hs.flv.huya.com/huyalive\",\"sFlvUrlSuffix\":\"flv\",\"sFlvAntiCode\":\"\",\"sHlsUrl\":\"http://hs.hls.huya.com/huyalive\",\"sHlsUrlSuffix\":\"m3u8\",\"sHlsAntiCode\":\"\",\"iLineIndex\":14,\"iIsMultiStream\":1,\"iPCPriorityRate\":100,\"iWebPriorityRate\":100,\"iMobilePriorityRate\":100,\"vFlvIPList\":[],\"iIsP2PSupport\":0,\"sP2pUrl\":\"http://hs.p2p.huya.com/huyalive\",\"sP2pUrlSuffix\":\"slice\",\"sP2pAntiCode\":\"\",\"lFreeFlag\":0,\"iIsHEVCSupport\":0,\"vP2pIPList\":[],\"mpExtArgs\":{},\"lTimespan\":16135995307}]",
+   "isFullUser": 0,
+   "screenshot": "https://anchorpost.msstatic.com/cdnimage/anchorpost/1071/97/1b70b2b18fa156936b69e336addd50_1_1794818573.jpg?spformat=png,webp",
+   "totalCount": 546341,
+   "nick": "李多多sweetie",
+   "uid": 1866617456,
+   "isSecret": 0,
+   "multiStreamFlag": 9,
+   "scoreIntro": 0,
+   "bitRate": 4000,
+   "screenType": 1,
+   "startTime": 1797398244,
+   "popular": 0,
+   "introduction": "谢谢逍遥哥的万元榜吖~hy最勤劳的小蜜蜂",
+   "gameFullName": "英雄联盟",
+   "gameId": 0,
+   "sex": 2,
+   "bussType": 1,
+   "liveId": 7719766675564216000,
+   "activityCount": 12055,
+   "roomLimit": 0,
+   "isRoomPay": 0,
+   "bitRateInfo": "[{\"sDisplayName\":\"蓝光4M\",\"iBitRate\":0,\"iCodecType\":0,\"iCompatibleFlag\":0,\"iHEVCBitRate\":-1},{\"sDisplayName\":\"超清\",\"iBitRate\":2000,\"iCodecType\":0,\"iCompatibleFlag\":0,\"iHEVCBitRate\":2000},{\"sDisplayName\":\"流畅\",\"iBitRate\":500,\"iCodecType\":0,\"iCompatibleFlag\":0,\"iHEVCBitRate\":500}]",
+   "time": 99,
+   "updateCacheTime": 1797404200,
+   "mStreamRatioWeb": "{\"TX\":0,\"AL\":-1,\"HS\":100}",
+   "liveSourceType": 0,
+   "isWatchTogetherVip": 0
+  },
+  "chTopId": 1866617456,
+  "subChId": 1866617456,
+  "welcomeText": "你知道我的缺点嘛？\n嗯，我缺点你呀！\n\n马甲格式：XX【i多多】\n想要你的订阅守护和宠爱~",
+  "roomPay": [],
+  "isRoomPay": false,
+  "realLiveStatus": "ON"
+ }
+}

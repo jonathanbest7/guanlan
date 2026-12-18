@@ -1,0 +1,50 @@
+appId: com.guanlan.app
+productName: Guanlan
+copyright: Copyright © 2026 bj777
+
+directories:
+  buildResources: resources
+  output: release
+
+files:
+  - out/**
+  - package.json
+
+# 托盘图标在运行时按文件路径读取，不放进 asar
+extraResources:
+  - from: resources/trayTemplate.png
+    to: trayTemplate.png
+  - from: resources/icon.png
+    to: icon.png
+
+asar: true
+# 没有原生依赖，跳过重建
+npmRebuild: false
+
+mac:
+  # 文件名里始终带系统和架构（如 Guanlan-0.1.0-mac-arm64.dmg），免得下载时分不清
+  artifactName: ${productName}-${version}-${os}-${arch}.${ext}
+  category: public.app-category.entertainment
+  icon: resources/icon.png
+  identity: null
+  notarize: false
+  target:
+    - target: dmg
+      arch: [arm64, x64]
+
+win:
+  # 1024 的 PNG 会自动转成各尺寸齐全的 ico
+  icon: resources/icon.png
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  artifactName: ${productName}-${version}-${os}-${arch}-setup.${ext}
+
+portable:
+  artifactName: ${productName}-${version}-${os}-${arch}-portable.${ext}
