@@ -24,14 +24,15 @@ jobs:
             os: windows-latest
             args: --win
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 24
           cache: npm
       - run: npm ci
       - run: npm run build
-      - run: npx electron-builder ${{ matrix.args }}
+        # 标签触发的构建里 electron-builder 会自己进入发布模式并索要 GitHub 令牌；这里只打包，发版交给下面的 release 任务
+      - run: npx electron-builder ${{ matrix.args }} --publish never
       - uses: actions/upload-artifact@v4
         with:
           name: guanlan-${{ matrix.name }}
