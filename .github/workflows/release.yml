@@ -33,7 +33,7 @@ jobs:
       - run: npm run build
         # 标签触发的构建里 electron-builder 会自己进入发布模式并索要 GitHub 令牌；这里只打包，发版交给下面的 release 任务
       - run: npx electron-builder ${{ matrix.args }} --publish never
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         with:
           name: guanlan-${{ matrix.name }}
           path: |
@@ -49,7 +49,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v6
         with:
           path: release
           pattern: guanlan-*
@@ -57,5 +57,10 @@ jobs:
       - name: Publish to GitHub Releases
         env:
           GH_TOKEN: ${{ github.token }}
+          # gh 只认 --repo 或 GH_REPO，不读 Actions 自带的 GITHUB_REPOSITORY；这个任务没有检出仓库，得显式告诉它目标仓库
+          GH_REPO: ${{ github.repository }}
           TAG: ${{ github.ref_name }}
-        run: gh release create "$TAG" --title "$TAG" --verify-tag --generate-notes release/*
+        # 版本记录可能在上一次失败的运行里已经建好：已存在就只补传文件，这样“重新运行失败的任务”也能成功
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --verify-tag --generate-notes
+          gh release upload "$TAG" release/* --clobber
